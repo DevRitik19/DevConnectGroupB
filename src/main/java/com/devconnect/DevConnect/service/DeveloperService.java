@@ -8,7 +8,11 @@ import java.util.Map;
 public interface DeveloperService {
 
     /*
+<<<<<<< HEAD
     Returns all the developers present in the Developer Store
+=======
+     * Returns all the developers present in the Developer Store
+>>>>>>> f2ece45c462cb73fadb78d78a5ec1bcc75f39505
      */
     public List<Developer> getAllDevelopers();
 
@@ -22,4 +26,8 @@ public interface DeveloperService {
 
     public Developer updateDeveloper(Long developerId, Map<String, Object> updatedValues);
 
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> f2ece45c462cb73fadb78d78a5ec1bcc75f39505

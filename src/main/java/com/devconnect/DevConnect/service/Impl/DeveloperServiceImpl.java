@@ -22,7 +22,10 @@ public class DeveloperServiceImpl implements DeveloperService {
         this.developerRepository = developerRepository;
     }
 
+<<<<<<< HEAD
 
+=======
+>>>>>>> f2ece45c462cb73fadb78d78a5ec1bcc75f39505
     @Override
     public List<Developer> getAllDevelopers() {
         List<Developer> allDevelopers = developerRepository.findAll();
@@ -53,12 +56,26 @@ public class DeveloperServiceImpl implements DeveloperService {
 
     @Override
     public Developer addDeveloper(Developer newDeveloper) {
+<<<<<<< HEAD
         //Duplicate Check
         if(developerRepository.findByEmailOrPhoneNumber(newDeveloper.getEmail(),
                 newDeveloper.getPhoneNumber()).isPresent() ) {
             return null;
         }
 
+=======
+        // Duplicate Check
+        if (developerRepository.findByEmailOrPhoneNumber(newDeveloper.getEmail(),
+                newDeveloper.getPhoneNumber()).isPresent()) {
+            return null;
+        }
+
+        newDeveloper.addSkill("React");
+        newDeveloper.addSkill("Java");
+        newDeveloper.addSkill("JavaScript");
+        newDeveloper.addSkill("Python");
+        newDeveloper.addSkill("Numpy");
+>>>>>>> f2ece45c462cb73fadb78d78a5ec1bcc75f39505
 
         Developer savedDeveloper = developerRepository.save(newDeveloper);
         return savedDeveloper;
@@ -73,4 +90,8 @@ public class DeveloperServiceImpl implements DeveloperService {
     public Developer updateDeveloper(Long developerId, Map<String, Object> updatedValues) {
         return null;
     }
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> f2ece45c462cb73fadb78d78a5ec1bcc75f39505
